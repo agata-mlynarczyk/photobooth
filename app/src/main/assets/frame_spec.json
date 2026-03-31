@@ -1,0 +1,13 @@
+{
+  "outputWidth": 1224,
+  "outputHeight": 1836,
+  "backgroundColor": "#FFF7F0",
+  "overlayAsset": "frame.png",
+  "backgroundAsset": "",
+  "slots": [
+    { "x": 68, "y": 67, "width": 511, "height": 712 },
+    { "x": 646, "y": 67, "width": 511, "height": 712 },
+    { "x": 67, "y": 847, "width": 511, "height": 712 },
+    { "x": 645, "y": 847, "width": 511, "height": 712 }
+  ]
+}

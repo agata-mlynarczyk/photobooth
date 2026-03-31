@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Photobooth</string>
+    <string name="camera_permission_denied">Aby uruchomić fotobudkę, potrzebna jest zgoda na użycie aparatu.</string>
+    <string name="camera_unavailable">Na tym urządzeniu nie znaleziono działającego aparatu.</string>
+    <string name="camera_not_ready">Aparat nadal się uruchamia. Spróbuj ponownie za chwilę.</string>
+    <string name="camera_starting">Uruchamianie aparatu...</string>
+    <string name="capture_failed">Robienie zdjęć nie powiodło się. Zresetuj i spróbuj ponownie.</string>
+    <string name="ready_message">Gotowi? Ustawcie się, naciśnijcie start i zmieniajcie pozę co 5 sekund.</string>
+    <string name="pose_now_message">Za chwilę kolejne zdjęcie.</string>
+    <string name="smile">Uśmiech</string>
+    <string name="review_message">Pasek zdjęć jest gotowy. Wydrukuj go albo zacznij od nowa.</string>
+    <string name="review_actions">Pasek zdjęć jest gotowy. Spróbuj wydruku ponownie albo zacznij od nowa.</string>
+    <string name="saved_message">Zdjęcia zostały zapisane w galerii.</string>
+    <string name="printing_message">Wysyłanie paska zdjęć do drukarki %1$s...</string>
+    <string name="print_sent_message">Zadanie drukowania wysłane. Powrót do podglądu.</string>
+    <string name="print_failed_message">Bezpośredni wydruk na %1$s nie powiódł się. Sprawdź ustawienia IPP w drukarce i spróbuj ponownie.</string>
+    <string name="printing_state">Drukowanie paska zdjęć...</string>
+    <string name="switch_camera">Przełącz aparat</string>
+    <string name="copy_count">Kopie</string>
+    <string name="start_session">Start</string>
+    <string name="session_running">Robienie zdjęć...</string>
+    <string name="restart_session">Jeszcze raz</string>
+    <string name="print_strip">Ponów wydruk</string>
+    <string name="final_strip_preview">Podgląd końcowego paska zdjęć</string>
+    <string name="shot_counter_idle">4 zdjęcia</string>
+    <string name="shot_counter_active">Zdjęcie %1$d z %2$d</string>
+</resources>

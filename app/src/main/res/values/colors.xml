@@ -1,0 +1,8 @@
+<resources>
+    <color name="surface_warm">#F7F0E8</color>
+    <color name="ink">#1C140F</color>
+    <color name="ink_muted">#5B4F46</color>
+    <color name="accent">#C66732</color>
+    <color name="accent_dark">#8E4419</color>
+    <color name="countdown_ink">#FFFFFF</color>
+</resources>
